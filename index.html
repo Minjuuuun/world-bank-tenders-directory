@@ -194,6 +194,18 @@ fetch('./search_index.json').then(r => r.json()).then(d => { DATA = d; render();
   .catch(() => { sbody.innerHTML = '<tr><td colspan="4">Browse by country below.</td></tr>'; });
 sq.addEventListener('input', render); sf.addEventListener('change', render);
 </script>
+<!-- CROSSLINK:START -->
+<style>
+.xlinks{max-width:1120px;margin:36px auto;padding:0 20px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;color:#111827}
+.xlinks h2{font-size:20px;font-weight:700;margin:0 0 12px;letter-spacing:-.015em}
+.xlinks nav{display:flex;flex-wrap:wrap;gap:8px 10px}
+.xlinks a{background:#fff;border:1px solid #e5e7eb;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:500;color:#0f5132;text-decoration:none;white-space:nowrap}
+.xlinks a:hover{border-color:#0f5132;text-decoration:none;background:#ecfdf5}
+.xlinks a.hub{background:#0f5132;border-color:#0f5132;color:#fff}
+.xlinks a.hub:hover{background:#0a3622}
+</style>
+<section class="xlinks" aria-label="Related public data directories"><h2>Explore More Public Data Directories</h2><nav><a href="https://minjuuuun.github.io/uk-visa-sponsors-directory/" rel="noopener">UK Visa Sponsors</a><a href="https://minjuuuun.github.io/us-h1b-sponsors-directory/" rel="noopener">US H-1B Sponsors</a><a href="https://minjuuuun.github.io/global-scholarships-directory/" rel="noopener">Global Scholarships</a><a href="https://minjuuuun.github.io/uk-public-tenders-directory/" rel="noopener">UK Public Tenders</a><a href="https://minjuuuun.github.io/us-startup-funding-formd-directory/" rel="noopener">US Startup Funding (SEC Form D)</a><a href="https://minjuuuun.github.io/us-clinical-trials-directory/" rel="noopener">US Clinical Trials</a><a href="https://minjuuuun.github.io/us-fda-recalls-devices-directory/" rel="noopener">US FDA Recalls &amp; Devices</a><a href="https://minjuuuun.github.io/us-npi-healthcare-directory/" rel="noopener">US NPI Healthcare</a><a href="https://minjuuuun.github.io/us-federal-regulations-directory/" rel="noopener">US Federal Register</a><a href="https://minjuuuun.github.io/australia-tenders-directory/" rel="noopener">Australia AusTender</a><a class="hub" href="https://minjuuuun.github.io/kdata-public-data-hub/" rel="noopener"><strong>All 11 directories (Hub) →</strong></a></nav></section>
+<!-- CROSSLINK:END -->
 <footer>
   <div class="wrap">
     <p>Data source: World Bank Procurement Notices API (search.worldbank.org), snapshot <strong>2026-12-11</strong>. Notices link to the official World Bank record where available; always confirm deadlines and eligibility on the source notice. Not affiliated with the World Bank Group.</p>
