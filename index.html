@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>World Bank Tenders Directory (1,000 Procurement Notices · 2026-12-11)</title>
+  <meta name="description" content="Search 1,000 recent World Bank procurement notices by country, notice type and sector; 281 open calls. Updated 2026-12-11." />
+  <link rel="canonical" href="https://minjuuuun.github.io/world-bank-tenders-directory/" />
+  <style>
+:root {
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --ink: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --accent: #0f5132;
+  --accent-soft: #ecfdf5;
+  --accent-hover: #0a3622;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+header.top {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 0;
+}
+.top-inner {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+}
+.brand { font-weight: 700; font-size: 16px; color: var(--ink); letter-spacing: -0.01em; }
+.brand span { color: var(--accent); }
+.nav { display: flex; gap: 18px; font-size: 14px; font-weight: 500; }
+.hero { padding: 40px 0 28px; border-bottom: 1px solid var(--border); }
+.eyebrow {
+  display: inline-block; font-size: 12px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--accent); background: var(--accent-soft);
+  padding: 4px 10px; border-radius: 999px; margin-bottom: 12px;
+}
+h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 38px); line-height: 1.15; letter-spacing: -0.025em; }
+.lead { margin: 0 0 22px; color: var(--muted); font-size: 16px; max-width: 720px; }
+.kpis {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px; margin: 20px 0 0;
+}
+.kpi {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
+}
+.kpi .val { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.kpi .lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.cta-strip {
+  margin-top: 24px; background: #111827; color: #f9fafb; border-radius: 12px;
+  padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+}
+.cta-strip h2 { margin: 0 0 4px; font-size: 16px; color: #ffffff; }
+.cta-strip p { margin: 0; font-size: 13px; color: #d1d5db; }
+.cta-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn {
+  display: inline-block; padding: 9px 15px; border-radius: 8px; font-size: 13px; font-weight: 600;
+  border: 1px solid transparent; cursor: pointer;
+}
+.btn-primary { background: #10b981; color: #052e16; }
+.btn-primary:hover { background: #34d399; text-decoration: none; }
+.btn-ghost { background: transparent; color: #f9fafb; border-color: #4b5563; }
+.btn-ghost:hover { border-color: #9ca3af; text-decoration: none; }
+main { padding: 32px 0 56px; }
+.section-title { font-size: 20px; font-weight: 700; margin: 0 0 14px; letter-spacing: -0.015em; }
+.controls {
+  display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px;
+}
+.controls input, .controls select {
+  padding: 10px 13px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--surface); font-size: 14px; color: var(--ink);
+}
+.controls input { flex: 1 1 260px; }
+.table-wrap {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow-x: auto;
+}
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--border); }
+th { background: #f9fafb; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: none; }
+.badge {
+  display: inline-block; font-size: 11px; padding: 2px 7px; border-radius: 999px;
+  background: #f3f4f6; color: #374151; margin: 2px 4px 2px 0; white-space: nowrap;
+}
+.badge-a { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.grid-links {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; margin-bottom: 36px;
+}
+.card-link {
+  display: flex; justify-content: space-between; align-items: center;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+  padding: 10px 14px; font-size: 14px; color: var(--ink);
+}
+.card-link:hover { border-color: var(--accent); text-decoration: none; }
+.card-link .cnt { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.meta-note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+footer {
+  border-top: 1px solid var(--border); padding: 28px 0; font-size: 13px; color: var(--muted);
+}
+.crumb { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "World Bank Procurement Notices (2026-12-11)", "description": "1,000 recent notices.", "creator": {"@type": "Organization", "name": "World Bank"}, "dateModified": "2026-12-11", "url": "https://minjuuuun.github.io/world-bank-tenders-directory/"}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="./index.html">World Bank Tenders <span>Directory</span></a>
+    <nav class="nav">
+      <a href="./index.html#search">Search Tenders</a>
+      <a href="./index.html#countries">Countries</a>
+      <a href="./index.html#types">Notice Types</a>
+      <a href="https://github.com/Minjuuuun/kdata-b2b-mcp-server" target="_blank" rel="noopener">API / MCP</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">World Bank Snapshot · 2026-12-11</span>
+    <h1>World Bank Tenders Directory</h1>
+    <p class="lead">Search the <strong>1,000</strong> most recent World Bank procurement notices (published 2026-12-01 to 2026-12-09) across <strong>112</strong> countries: goods, works and consulting opportunities, with <strong>281</strong> still open calls.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="val">1,000</div><div class="lbl">Notices</div></div>
+      <div class="kpi"><div class="val">281</div><div class="lbl">Open Calls</div></div>
+      <div class="kpi"><div class="val">112</div><div class="lbl">Countries / Regions</div></div>
+      <div class="kpi"><div class="val">4</div><div class="lbl">Notice Types</div></div>
+    </div>
+    
+<div class="cta-strip">
+  <div>
+    <h2>Need all 1,000 notices as CSV, or a live tender feed?</h2>
+    <p>Cleaned World Bank procurement notices by country, type and sector, plus an open-for-bids file.</p>
+  </div>
+  <div class="cta-btns">
+    <a class="btn btn-primary" href="https://kdataworks.gumroad.com/l/oggwhz" target="_blank" rel="noopener">Get Cleaned CSV Pack</a>
+    <a class="btn btn-ghost" href="https://github.com/Minjuuuun/kdata-b2b-mcp-server" target="_blank" rel="noopener">Connect via MCP / Apify API</a>
+  </div>
+</div>
+  </div>
+</section>
+<main class="wrap">
+  <section id="search" style="margin-bottom:40px;">
+    <h2 class="section-title">Instant Tender Search</h2>
+    <div class="controls">
+      <input id="sq" type="search" placeholder="Search title, country or notice ID (e.g. solar, Kenya, consultant)..." />
+      <select id="sf"><option value="all">All notices</option><option value="open">Open calls only</option>
+        <option value="cat:Consulting Services">Consulting Services</option><option value="cat:Works">Works</option><option value="cat:Goods">Goods</option><option value="cat:Non-consulting Services">Non-consulting Services</option></select>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Notice</th><th>Country</th><th>Type</th><th>Deadline</th></tr></thead>
+      <tbody id="sbody"><tr><td colspan="4" style="color:#6b7280;">Loading search index...</td></tr></tbody>
+    </table></div>
+    <p class="meta-note" id="smeta">Loading...</p>
+  </section>
+  <section id="countries"><h2 class="section-title">Browse by Country</h2><div class="grid-links"><a class="card-link" href="country/india.html"><span>India</span><span class="cnt">99</span></a><a class="card-link" href="country/western-and-central-africa.html"><span>Western and Central Africa</span><span class="cnt">84</span></a><a class="card-link" href="country/nigeria.html"><span>Nigeria</span><span class="cnt">48</span></a><a class="card-link" href="country/eastern-and-southern-africa.html"><span>Eastern and Southern Africa</span><span class="cnt">37</span></a><a class="card-link" href="country/cote-d-ivoire.html"><span>Cote d&#x27;Ivoire</span><span class="cnt">32</span></a><a class="card-link" href="country/pakistan.html"><span>Pakistan</span><span class="cnt">30</span></a><a class="card-link" href="country/burkina-faso.html"><span>Burkina Faso</span><span class="cnt">28</span></a><a class="card-link" href="country/congo-democratic-republic-of.html"><span>Congo, Democratic Republic of</span><span class="cnt">28</span></a><a class="card-link" href="country/ethiopia.html"><span>Ethiopia</span><span class="cnt">28</span></a><a class="card-link" href="country/guinea.html"><span>Guinea</span><span class="cnt">27</span></a><a class="card-link" href="country/mozambique.html"><span>Mozambique</span><span class="cnt">26</span></a><a class="card-link" href="country/sri-lanka.html"><span>Sri Lanka</span><span class="cnt">24</span></a><a class="card-link" href="country/bangladesh.html"><span>Bangladesh</span><span class="cnt">22</span></a><a class="card-link" href="country/turkiye.html"><span>Turkiye</span><span class="cnt">18</span></a><a class="card-link" href="country/niger.html"><span>Niger</span><span class="cnt">17</span></a><a class="card-link" href="country/cambodia.html"><span>Cambodia</span><span class="cnt">13</span></a><a class="card-link" href="country/haiti.html"><span>Haiti</span><span class="cnt">13</span></a><a class="card-link" href="country/madagascar.html"><span>Madagascar</span><span class="cnt">13</span></a><a class="card-link" href="country/west-bank-and-gaza.html"><span>West Bank and Gaza</span><span class="cnt">13</span></a><a class="card-link" href="country/senegal.html"><span>Senegal</span><span class="cnt">12</span></a><a class="card-link" href="country/burundi.html"><span>Burundi</span><span class="cnt">11</span></a><a class="card-link" href="country/djibouti.html"><span>Djibouti</span><span class="cnt">11</span></a><a class="card-link" href="country/tanzania.html"><span>Tanzania</span><span class="cnt">11</span></a><a class="card-link" href="country/brazil.html"><span>Brazil</span><span class="cnt">10</span></a><a class="card-link" href="country/el-salvador.html"><span>El Salvador</span><span class="cnt">10</span></a><a class="card-link" href="country/moldova.html"><span>Moldova</span><span class="cnt">10</span></a><a class="card-link" href="country/dominican-republic.html"><span>Dominican Republic</span><span class="cnt">9</span></a><a class="card-link" href="country/honduras.html"><span>Honduras</span><span class="cnt">9</span></a><a class="card-link" href="country/togo.html"><span>Togo</span><span class="cnt">9</span></a><a class="card-link" href="country/ukraine.html"><span>Ukraine</span><span class="cnt">9</span></a><a class="card-link" href="country/angola.html"><span>Angola</span><span class="cnt">8</span></a><a class="card-link" href="country/congo-republic-of.html"><span>Congo, Republic of</span><span class="cnt">8</span></a><a class="card-link" href="country/indonesia.html"><span>Indonesia</span><span class="cnt">8</span></a><a class="card-link" href="country/mali.html"><span>Mali</span><span class="cnt">8</span></a><a class="card-link" href="country/philippines.html"><span>Philippines</span><span class="cnt">8</span></a><a class="card-link" href="country/southwest-indian-ocean.html"><span>Southwest Indian Ocean</span><span class="cnt">8</span></a><a class="card-link" href="country/uzbekistan.html"><span>Uzbekistan</span><span class="cnt">8</span></a><a class="card-link" href="country/bolivia.html"><span>Bolivia</span><span class="cnt">7</span></a><a class="card-link" href="country/china.html"><span>China</span><span class="cnt">7</span></a><a class="card-link" href="country/georgia.html"><span>Georgia</span><span class="cnt">7</span></a><a class="card-link" href="country/guyana.html"><span>Guyana</span><span class="cnt">7</span></a><a class="card-link" href="country/lesotho.html"><span>Lesotho</span><span class="cnt">7</span></a><a class="card-link" href="country/mauritania.html"><span>Mauritania</span><span class="cnt">7</span></a><a class="card-link" href="country/rwanda.html"><span>Rwanda</span><span class="cnt">7</span></a><a class="card-link" href="country/sudan.html"><span>Sudan</span><span class="cnt">7</span></a><a class="card-link" href="country/central-african-republic.html"><span>Central African Republic</span><span class="cnt">6</span></a><a class="card-link" href="country/malawi.html"><span>Malawi</span><span class="cnt">6</span></a><a class="card-link" href="country/uganda.html"><span>Uganda</span><span class="cnt">6</span></a><a class="card-link" href="country/zambia.html"><span>Zambia</span><span class="cnt">6</span></a><a class="card-link" href="country/gabon.html"><span>Gabon</span><span class="cnt">5</span></a><a class="card-link" href="country/ghana.html"><span>Ghana</span><span class="cnt">5</span></a><a class="card-link" href="country/horn-of-africa.html"><span>Horn of Africa</span><span class="cnt">5</span></a><a class="card-link" href="country/jordan.html"><span>Jordan</span><span class="cnt">5</span></a><a class="card-link" href="country/kenya.html"><span>Kenya</span><span class="cnt">5</span></a><a class="card-link" href="country/micronesia-federated-states-of.html"><span>Micronesia, Federated States of</span><span class="cnt">5</span></a><a class="card-link" href="country/tajikistan.html"><span>Tajikistan</span><span class="cnt">5</span></a><a class="card-link" href="country/uruguay.html"><span>Uruguay</span><span class="cnt">5</span></a><a class="card-link" href="country/central-africa.html"><span>Central Africa</span><span class="cnt">4</span></a><a class="card-link" href="country/central-asia.html"><span>Central Asia</span><span class="cnt">4</span></a><a class="card-link" href="country/comoros.html"><span>Comoros</span><span class="cnt">4</span></a><a class="card-link" href="country/lebanon.html"><span>Lebanon</span><span class="cnt">4</span></a><a class="card-link" href="country/mongolia.html"><span>Mongolia</span><span class="cnt">4</span></a><a class="card-link" href="country/sao-tome-and-principe.html"><span>Sao Tome and Principe</span><span class="cnt">4</span></a><a class="card-link" href="country/serbia.html"><span>Serbia</span><span class="cnt">4</span></a><a class="card-link" href="country/tuvalu.html"><span>Tuvalu</span><span class="cnt">4</span></a><a class="card-link" href="country/bosnia-and-herzegovina.html"><span>Bosnia and Herzegovina</span><span class="cnt">3</span></a><a class="card-link" href="country/caribbean.html"><span>Caribbean</span><span class="cnt">3</span></a><a class="card-link" href="country/colombia.html"><span>Colombia</span><span class="cnt">3</span></a><a class="card-link" href="country/liberia.html"><span>Liberia</span><span class="cnt">3</span></a><a class="card-link" href="country/south-sudan.html"><span>South Sudan</span><span class="cnt">3</span></a><a class="card-link" href="country/suriname.html"><span>Suriname</span><span class="cnt">3</span></a><a class="card-link" href="country/western-balkans.html"><span>Western Balkans</span><span class="cnt">3</span></a><a class="card-link" href="country/albania.html"><span>Albania</span><span class="cnt">2</span></a><a class="card-link" href="country/armenia.html"><span>Armenia</span><span class="cnt">2</span></a><a class="card-link" href="country/benin.html"><span>Benin</span><span class="cnt">2</span></a><a class="card-link" href="country/bhutan.html"><span>Bhutan</span><span class="cnt">2</span></a><a class="card-link" href="country/cameroon.html"><span>Cameroon</span><span class="cnt">2</span></a><a class="card-link" href="country/chad.html"><span>Chad</span><span class="cnt">2</span></a><a class="card-link" href="country/east-asia-and-pacific.html"><span>East Asia and Pacific</span><span class="cnt">2</span></a><a class="card-link" href="country/ecuador.html"><span>Ecuador</span><span class="cnt">2</span></a><a class="card-link" href="country/egypt-arab-republic-of.html"><span>Egypt, Arab Republic of</span><span class="cnt">2</span></a><a class="card-link" href="country/kiribati.html"><span>Kiribati</span><span class="cnt">2</span></a><a class="card-link" href="country/kyrgyz-republic.html"><span>Kyrgyz Republic</span><span class="cnt">2</span></a><a class="card-link" href="country/montenegro.html"><span>Montenegro</span><span class="cnt">2</span></a><a class="card-link" href="country/nepal.html"><span>Nepal</span><span class="cnt">2</span></a><a class="card-link" href="country/papua-new-guinea.html"><span>Papua New Guinea</span><span class="cnt">2</span></a><a class="card-link" href="country/peru.html"><span>Peru</span><span class="cnt">2</span></a><a class="card-link" href="country/sierra-leone.html"><span>Sierra Leone</span><span class="cnt">2</span></a><a class="card-link" href="country/somalia-federal-republic-of.html"><span>Somalia, Federal Republic of</span><span class="cnt">2</span></a><a class="card-link" href="country/syrian-arab-republic.html"><span>Syrian Arab Republic</span><span class="cnt">2</span></a><a class="card-link" href="country/tunisia.html"><span>Tunisia</span><span class="cnt">2</span></a><a class="card-link" href="country/viet-nam.html"><span>Viet Nam</span><span class="cnt">2</span></a><a class="card-link" href="country/afghanistan.html"><span>Afghanistan</span><span class="cnt">1</span></a><a class="card-link" href="country/argentina.html"><span>Argentina</span><span class="cnt">1</span></a><a class="card-link" href="country/azerbaijan.html"><span>Azerbaijan</span><span class="cnt">1</span></a><a class="card-link" href="country/belize.html"><span>Belize</span><span class="cnt">1</span></a><a class="card-link" href="country/botswana.html"><span>Botswana</span><span class="cnt">1</span></a><a class="card-link" href="country/drc-angola.html"><span>DRC - Angola</span><span class="cnt">1</span></a><a class="card-link" href="country/guatemala.html"><span>Guatemala</span><span class="cnt">1</span></a><a class="card-link" href="country/guinea-bissau.html"><span>Guinea-Bissau</span><span class="cnt">1</span></a><a class="card-link" href="country/iraq.html"><span>Iraq</span><span class="cnt">1</span></a><a class="card-link" href="country/kazakhstan.html"><span>Kazakhstan</span><span class="cnt">1</span></a><a class="card-link" href="country/kosovo.html"><span>Kosovo</span><span class="cnt">1</span></a><a class="card-link" href="country/lao-people-s-democratic-republic.html"><span>Lao People&#x27;s Democratic Republic</span><span class="cnt">1</span></a><a class="card-link" href="country/marshall-islands.html"><span>Marshall Islands</span><span class="cnt">1</span></a><a class="card-link" href="country/mauritius.html"><span>Mauritius</span><span class="cnt">1</span></a><a class="card-link" href="country/morocco.html"><span>Morocco</span><span class="cnt">1</span></a><a class="card-link" href="country/oecs-countries.html"><span>OECS Countries</span><span class="cnt">1</span></a><a class="card-link" href="country/paraguay.html"><span>Paraguay</span><span class="cnt">1</span></a><a class="card-link" href="country/south-africa.html"><span>South Africa</span><span class="cnt">1</span></a><a class="card-link" href="country/southern-africa.html"><span>Southern Africa</span><span class="cnt">1</span></a><a class="card-link" href="country/vanuatu.html"><span>Vanuatu</span><span class="cnt">1</span></a></div></section>
+  <section id="types"><h2 class="section-title">Browse by Notice Type &amp; Category</h2><div class="grid-links"><a class="card-link" href="type/contract-award.html"><span>Contract Award</span><span class="cnt">719</span></a><a class="card-link" href="type/request-for-expression-of-interest.html"><span>Request for Expression of Interest</span><span class="cnt">141</span></a><a class="card-link" href="type/invitation-for-bids.html"><span>Invitation for Bids</span><span class="cnt">139</span></a><a class="card-link" href="type/invitation-for-prequalification.html"><span>Invitation for Prequalification</span><span class="cnt">1</span></a><a class="card-link" href="type/category-category-consulting-services.html"><span>Consulting Services (category)</span><span class="cnt">336</span></a><a class="card-link" href="type/category-category-works.html"><span>Works (category)</span><span class="cnt">291</span></a><a class="card-link" href="type/category-category-goods.html"><span>Goods (category)</span><span class="cnt">284</span></a><a class="card-link" href="type/category-category-non-consulting-services.html"><span>Non-consulting Services (category)</span><span class="cnt">89</span></a></div></section>
+  <section id="sectors"><h2 class="section-title">Browse by Sector</h2><div class="grid-links"><a class="card-link" href="sector/public-administration-agriculture-fishing-forestry.html"><span>Public Administration - Agriculture, Fishing &amp; Forestry</span><span class="cnt">152</span></a><a class="card-link" href="sector/social-protection.html"><span>Social Protection</span><span class="cnt">142</span></a><a class="card-link" href="sector/agricultural-markets-commercialization-and-agri-business.html"><span>Agricultural markets, commercialization and agri-business</span><span class="cnt">139</span></a><a class="card-link" href="sector/ict-infrastructure.html"><span>ICT Infrastructure</span><span class="cnt">101</span></a><a class="card-link" href="sector/sub-national-government.html"><span>Sub-National Government</span><span class="cnt">94</span></a><a class="card-link" href="sector/rural-and-inter-urban-roads.html"><span>Rural and Inter-Urban Roads</span><span class="cnt">93</span></a><a class="card-link" href="sector/other-water-supply-sanitation-and-waste-management.html"><span>Other Water Supply, Sanitation and Waste Management</span><span class="cnt">84</span></a><a class="card-link" href="sector/agricultural-extension-research-and-other-support-activities.html"><span>Agricultural Extension, Research, and Other Support Activities</span><span class="cnt">78</span></a><a class="card-link" href="sector/public-administration-social-protection.html"><span>Public Administration - Social Protection</span><span class="cnt">75</span></a><a class="card-link" href="sector/livestock.html"><span>Livestock</span><span class="cnt">71</span></a><a class="card-link" href="sector/irrigation-and-drainage.html"><span>Irrigation and Drainage</span><span class="cnt">70</span></a><a class="card-link" href="sector/ict-services.html"><span>ICT Services</span><span class="cnt">63</span></a><a class="card-link" href="sector/public-administration-water-sanitation-and-waste-management.html"><span>Public Administration - Water, Sanitation and Waste Management</span><span class="cnt">62</span></a><a class="card-link" href="sector/water-supply.html"><span>Water Supply</span><span class="cnt">62</span></a><a class="card-link" href="sector/other-public-administration.html"><span>Other Public Administration</span><span class="cnt">54</span></a><a class="card-link" href="sector/public-administration-education.html"><span>Public Administration - Education</span><span class="cnt">54</span></a><a class="card-link" href="sector/other-agriculture-fishing-and-forestry.html"><span>Other Agriculture, Fishing and Forestry</span><span class="cnt">53</span></a><a class="card-link" href="sector/health.html"><span>Health</span><span class="cnt">50</span></a><a class="card-link" href="sector/public-administration-transportation.html"><span>Public Administration - Transportation</span><span class="cnt">50</span></a><a class="card-link" href="sector/public-administration-industry-trade-and-services.html"><span>Public Administration - Industry, Trade and Services</span><span class="cnt">47</span></a><a class="card-link" href="sector/central-government-central-agencies.html"><span>Central Government (Central Agencies)</span><span class="cnt">45</span></a><a class="card-link" href="sector/public-administration-health.html"><span>Public Administration - Health</span><span class="cnt">42</span></a><a class="card-link" href="sector/public-administration-information-and-communications-technologies.html"><span>Public Administration - Information and Communications Technologies</span><span class="cnt">42</span></a><a class="card-link" href="sector/forestry.html"><span>Forestry</span><span class="cnt">37</span></a><a class="card-link" href="sector/fisheries.html"><span>Fisheries</span><span class="cnt">35</span></a><a class="card-link" href="sector/secondary-education.html"><span>Secondary Education</span><span class="cnt">33</span></a><a class="card-link" href="sector/sanitation.html"><span>Sanitation</span><span class="cnt">32</span></a><a class="card-link" href="sector/health-facilities-and-construction.html"><span>Health Facilities and Construction</span><span class="cnt">31</span></a><a class="card-link" href="sector/crops.html"><span>Crops</span><span class="cnt">29</span></a><a class="card-link" href="sector/public-administration-energy-and-extractives.html"><span>Public Administration - Energy and Extractives</span><span class="cnt">25</span></a><a class="card-link" href="sector/other-industry-trade-and-services.html"><span>Other Industry, Trade and Services</span><span class="cnt">18</span></a><a class="card-link" href="sector/energy-transmission-and-distribution.html"><span>Energy Transmission and Distribution</span><span class="cnt">17</span></a><a class="card-link" href="sector/workforce-development-and-vocational-education.html"><span>Workforce Development and Vocational Education</span><span class="cnt">17</span></a><a class="card-link" href="sector/housing-construction.html"><span>Housing Construction</span><span class="cnt">16</span></a><a class="card-link" href="sector/other-energy-and-extractives.html"><span>Other Energy and Extractives</span><span class="cnt">14</span></a><a class="card-link" href="sector/renewable-energy-solar.html"><span>Renewable Energy Solar</span><span class="cnt">14</span></a><a class="card-link" href="sector/tourism.html"><span>Tourism</span><span class="cnt">13</span></a><a class="card-link" href="sector/urban-transport.html"><span>Urban Transport</span><span class="cnt">13</span></a><a class="card-link" href="sector/other-education.html"><span>Other Education</span><span class="cnt">12</span></a><a class="card-link" href="sector/tertiary-education.html"><span>Tertiary Education</span><span class="cnt">11</span></a></div></section>
+</main>
+<script>
+let DATA = [];
+const TODAY = '2026-12-11';
+const sbody = document.getElementById('sbody'), smeta = document.getElementById('smeta');
+const sq = document.getElementById('sq'), sf = document.getElementById('sf');
+function esc(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+function isOpen(r) { return r[5] && r[5] >= TODAY && !/award|plan/i.test(r[2]); }
+function render() {
+  const q = sq.value.trim().toLowerCase(), f = sf.value;
+  let hits = 0; const out = [];
+  for (const r of DATA) {
+    if (f === 'open' && !isOpen(r)) continue;
+    if (f.startsWith('cat:') && r[3] !== f.slice(4)) continue;
+    if (q && !(r[0] + ' ' + r[1] + ' ' + r[7]).toLowerCase().includes(q)) continue;
+    hits++;
+    if (out.length < 60) {
+      const link = r[6] ? ` <a href="${esc(r[6])}" target="_blank" rel="noopener nofollow">↗</a>` : '';
+      out.push(`<tr><td><strong>${esc(r[0].length > 160 ? r[0].slice(0, 159) + '…' : r[0])}</strong>${link}<br><span class="meta-note">${esc(r[7])} · ${esc(r[3])} · ${esc(r[4])}</span></td><td>${esc(r[1])}</td><td><span class="badge badge-a">${esc(r[2])}</span></td><td>${esc(r[5] || '—')}</td></tr>`);
+    }
+  }
+  sbody.innerHTML = out.length ? out.join('') : '<tr><td colspan="4" style="color:#6b7280;">No matches. Try another keyword or browse by country below.</td></tr>';
+  smeta.textContent = `Showing ${out.length} of ${hits.toLocaleString()} matches (index: 1,000 notices).`;
+}
+fetch('./search_index.json').then(r => r.json()).then(d => { DATA = d; render(); })
+  .catch(() => { sbody.innerHTML = '<tr><td colspan="4">Browse by country below.</td></tr>'; });
+sq.addEventListener('input', render); sf.addEventListener('change', render);
+</script>
+<footer>
+  <div class="wrap">
+    <p>Data source: World Bank Procurement Notices API (search.worldbank.org), snapshot <strong>2026-12-11</strong>. Notices link to the official World Bank record where available; always confirm deadlines and eligibility on the source notice. Not affiliated with the World Bank Group.</p>
+    <p>Maintained by <a href="https://apify.com/kdata-works" target="_blank" rel="noopener">kdata-works</a> · <a href="https://github.com/Minjuuuun/kdata-b2b-mcp-server" target="_blank" rel="noopener">Open-Source MCP Server</a> · <a href="https://kdataworks.gumroad.com/l/oggwhz" target="_blank" rel="noopener">Cleaned B2B Data Packs</a></p>
+  </div>
+</footer>
+</body>
+</html>
